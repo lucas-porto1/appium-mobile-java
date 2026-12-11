@@ -12,8 +12,8 @@
     "appium:drivers": "appium driver list --installed"
   },
   "devDependencies": {
-    "appium": "^3.9.0",
-    "appium-uiautomator2-driver": "^8.4.0"
+    "appium": "^4.1.0",
+    "appium-uiautomator2-driver": "^10.8.1"
   },
   "allowScripts": {
     "appium": true
