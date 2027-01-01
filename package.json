@@ -13,7 +13,7 @@
   },
   "devDependencies": {
     "appium": "^3.9.0",
-    "appium-uiautomator2-driver": "^8.4.0"
+    "appium-uiautomator2-driver": "^10.13.0"
   },
   "allowScripts": {
     "appium": true
